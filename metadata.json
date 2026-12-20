@@ -1,0 +1,6 @@
+{
+  "name": "مطابق — صوّر، طابق، وفّر",
+  "description": "تطبيق عربي ذكي للبحث بالصورة ومقارنة الأسعار عبر أشهر المتاجر العربية والعالمية للعثور على أرخص سعر.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
